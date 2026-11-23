@@ -1,0 +1,71 @@
+version: 1
+
+# Converted from Zenodo record 15319926 (https://zenodo.org/records/15319926).
+project:
+  id: isp-dandawate-2025-cebra-bci-ecog
+  title: "A Comparative Analysis of Spatial Filtering and CEBRA Methodologies for Enhancing BCI Adaptability on ECoG Data"
+  doi: 10.5281/zenodo.15319926
+  date: 2025-05-01
+  authors:
+  - name:
+      given: "A."
+      family: "Dandawate"
+    affiliations:
+    - "Independent Researcher"
+    # roles: from the CRediT sheet
+  - name:
+      given: "A. M."
+      family: "Kharazi"
+    affiliations:
+    - "Tarbiat Modares University"
+    # roles: from the CRediT sheet
+  - name:
+      given: "L."
+      family: "McPherson"
+    affiliations:
+    - "Independent Researcher"
+    # roles: from the CRediT sheet
+  - name:
+      given: "X."
+      family: "Molina-Padilla"
+    affiliations:
+    - "Research and Development Department, Mirai Innovation Research Institute, Osaka, Japan"
+    # roles: from the CRediT sheet
+  - name:
+      given: "J."
+      family: "Srinivasan"
+    affiliations:
+    - "Independent Researcher"
+    # roles: from the CRediT sheet
+  - name:
+      given: "J."
+      family: "Teyavongsak"
+    affiliations:
+    - "Imperial College London"
+    # roles: from the CRediT sheet
+  - name:
+      given: "M."
+      family: "Fahimi Hnazaee"
+    affiliations:
+    - "University College London"
+    # roles: from the CRediT sheet
+  keywords:
+  - "BCI Adaptability"
+  - "Spatial Filtering"
+  - "CEBRA"
+  - "ECoG Processing"
+  github: https://github.com/impact-scholars/dandawate-2025-cebra-bci-ecog
+  bibliography:
+  - bib.bib
+  toc:
+  - file: index.md
+  downloads:
+  - title: Seminar Presentation
+    url: https://youtu.be/5Rj6ndkMumU?feature=shared
+  - file: "ISP2025-Akito Adaptive Modeling-Codes.ipynb"
+    title: Code
+  options:
+    youtube: https://youtu.be/5Rj6ndkMumU?feature=shared
+    oaktree-sapling:
+      version: v0.4.0-dev.12
+      edition: isp-micropublication-2024
