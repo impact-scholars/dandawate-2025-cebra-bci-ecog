@@ -78,7 +78,7 @@ project:
   downloads:
   - title: Seminar Presentation
     url: https://youtu.be/5Rj6ndkMumU?feature=shared
-  - file: "ISP2025-Akito Adaptive Modeling-Codes.ipynb"
+  - file: "code/ISP2025-Akito Adaptive Modeling-Codes.ipynb"
     title: Code
   options:
     youtube: https://youtu.be/5Rj6ndkMumU?feature=shared
