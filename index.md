@@ -8,6 +8,10 @@ acknowledgements: |
   We are sincerely grateful to the Impact Scholars Program and Neuromatch Academy for their invaluable support and guidance throughout this research. The resources and mentorship have greatly contributed to the development and success of this study. We also extend our thanks to the researchers and volunteers involved in the program for their commitment to promoting innovation and scientific advancement.
 ---
 
+:::{important} Reconstructed paper
+This is a reconstruction of a paper originally published on Zenodo. It was converted to this platform without the authors' direct input, and its layout differs from the original. The version of record is at <https://zenodo.org/records/15319926>.
+:::
+
 Electrocorticographic (ECoG) signals for motor tasks are rich but highly complex. The broad spatial and spectral features of ECoG recordings mean that different studies often select widely varying signal components and decoding models [@volkova2019; @saibene2024; @saeidi2021; @xu2021]. While linear models [@parra2005; @jas2018; @hu2007; @whitmer2010; @liu2015] like spatial filtering [@schaworonkow2021] offer simplicity, they may miss the nonlinear structure of neural data. Nonlinear methods such as CEBRA [@schneider2023] aim to uncover shared latent spaces without heavy reliance on prior knowledge. Here, we compare spatial filtering and CEBRA on human ECoG data to evaluate their effectiveness in extracting features that generalize across individuals, addressing a key challenge for adaptive and interpretable BCIs.
 
 # Experimental Recordings
