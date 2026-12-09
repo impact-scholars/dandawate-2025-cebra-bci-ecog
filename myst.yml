@@ -1,0 +1,33 @@
+version: 1
+
+# Your paper's metadata. Fill in the form below; do not add `extends:`.
+# https://scholar.nexus/oaktree-sapling/start/paper
+project:
+  # An id unique in the journal.
+  # https://scholar.nexus/oaktree-sapling/reference/files#id-pattern
+  id: CHANGE-ME-template-placeholder
+  title: CHANGE-ME (your paper title)
+  github: https://github.com/impact-scholars/dandawate-2025-cebra-bci-ecog
+  # Author fields: https://mystmd.org/guide/frontmatter#frontmatter-authors
+  # authors:
+  #   - name:
+  #       given: Ada
+  #       family: Lovelace
+  #     orcid: 0000-0000-0000-0000
+  #     affiliations:
+  #       - Your Institution
+  #     email: you@example.org
+  #     corresponding: true
+  #     roles:
+  #       - conceptualization
+  #       - writing - original draft
+  # keywords:
+  #   - keyword one
+  #   - keyword two
+  # thumbnails/thumbnail.png is the picture on the journal's paper list; replace the grey one.
+  bibliography:
+    - bib.bib
+  options:
+    # Written by `oak bootstrap`: the edition this paper belongs to.
+    oaktree-sapling:
+      edition: isp-micropublication-2024
