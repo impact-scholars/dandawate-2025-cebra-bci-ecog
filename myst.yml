@@ -1,33 +1,86 @@
 version: 1
 
-# Your paper's metadata. Fill in the form below; do not add `extends:`.
-# https://scholar.nexus/oaktree-sapling/start/paper
+# Converted from Zenodo record 15319926 (https://zenodo.org/records/15319926): manuscript PDF,
+# public summary, CRediT sheet, figure and code notebook.
 project:
-  # An id unique in the journal.
-  # https://scholar.nexus/oaktree-sapling/reference/files#id-pattern
-  id: CHANGE-ME-template-placeholder
-  title: CHANGE-ME (your paper title)
+  id: isp-dandawate-2025-cebra-bci-ecog
+  title: "A Comparative Analysis of Spatial Filtering and CEBRA Methodologies for Enhancing BCI Adaptability on ECoG Data"
+  doi: 10.5281/zenodo.15319926
+  date: 2025-05-01
+  authors:
+  - name:
+      given: Anushka
+      family: Dandawate
+    email: anushkadandawate1@gmail.com
+    corresponding: true
+    affiliations:
+    - Independent Researcher
+    roles: [Conceptualization, Data curation, Formal analysis, Investigation, Methodology, Software, Validation, Visualization, Writing - original draft, Writing - review & editing]
+  - name:
+      given: Amir Mohammad
+      family: Kharazi
+    email: a.m.kharazi.ac@gmail.com
+    corresponding: true
+    affiliations:
+    - Department of Computer Science, Tarbiat Modares University, Tehran, Iran
+    roles: [Conceptualization, Data curation, Formal analysis, Investigation, Methodology, Software, Validation, Visualization, Writing - original draft, Writing - review & editing]
+  - name:
+      given: Leaha
+      family: McPherson
+    orcid: 0009-0008-4086-5347
+    email: leahaj.mcpherson@gmail.com
+    corresponding: true
+    affiliations:
+    - Independent Researcher
+    roles: [Conceptualization, Data curation, Formal analysis, Investigation, Methodology, Project administration, Software, Supervision, Validation, Visualization, Writing - original draft, Writing - review & editing]
+  - name:
+      given: Ximena
+      family: Molina-Padilla
+    orcid: 0009-0000-9390-7573
+    email: ximena.mpad@gmail.com
+    corresponding: true
+    affiliations:
+    - Research and Development Department, Mirai Innovation Research Institute, Osaka, Japan
+    roles: [Conceptualization, Formal analysis, Investigation, Methodology, Software, Validation, Visualization, Writing - original draft, Writing - review & editing]
+  - name:
+      given: Jayashree
+      family: Srinivasan
+    email: jayashreesrinivasan041@gmail.com
+    corresponding: true
+    affiliations:
+    - Independent Researcher
+    roles: [Conceptualization, Data curation, Formal analysis, Investigation, Methodology, Software, Validation, Visualization, Writing - original draft, Writing - review & editing]
+  - name:
+      given: Jom
+      family: Teyavongsak
+    email: jomteyavongsak@gmail.com
+    corresponding: true
+    affiliations:
+    - Department of Biomedical Engineering, Imperial College London, London, United Kingdom
+    roles: [Conceptualization, Data curation, Formal analysis, Investigation, Methodology, Software, Validation, Visualization, Writing - original draft, Writing - review & editing]
+  - name:
+      given: Mansoureh
+      family: Fahimi Hnazaee
+      literal: Mansoureh Fahimi Hnazaee
+    affiliations:
+    - Department of Imaging Neuroscience, University College London, London, United Kingdom
+    roles: [Conceptualization, Investigation, Methodology, Project administration, Supervision]
+  keywords:
+  - "BCI Adaptability"
+  - "Spatial Filtering"
+  - "CEBRA"
+  - "ECoG Processing"
   github: https://github.com/impact-scholars/dandawate-2025-cebra-bci-ecog
-  # Author fields: https://mystmd.org/guide/frontmatter#frontmatter-authors
-  # authors:
-  #   - name:
-  #       given: Ada
-  #       family: Lovelace
-  #     orcid: 0000-0000-0000-0000
-  #     affiliations:
-  #       - Your Institution
-  #     email: you@example.org
-  #     corresponding: true
-  #     roles:
-  #       - conceptualization
-  #       - writing - original draft
-  # keywords:
-  #   - keyword one
-  #   - keyword two
-  # thumbnails/thumbnail.png is the picture on the journal's paper list; replace the grey one.
   bibliography:
-    - bib.bib
+  - bib.bib
+  toc:
+  - file: index.md
+  downloads:
+  - title: Seminar Presentation
+    url: https://youtu.be/5Rj6ndkMumU?feature=shared
+  - file: "code/ISP2025-Akito Adaptive Modeling-Codes.ipynb"
+    title: Code
   options:
-    # Written by `oak bootstrap`: the edition this paper belongs to.
+    youtube: https://youtu.be/5Rj6ndkMumU?feature=shared
     oaktree-sapling:
       edition: isp-micropublication-2024
